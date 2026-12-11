@@ -168,6 +168,11 @@ export const frenchContent = {
         desc: 'Site web d’une société de production audiovisuelle uruguayenne, dont l’univers visuel cinématographique met en valeur l’identité et les productions.',
         alt: 'Page d’accueil de RÍO CINE avec une caméra de cinéma, le logo et la navigation sur fond sombre.',
       },
+      {
+        id: 'nidito-crochet', name: 'Nidito Crochet', category: 'E-commerce · Boutique en ligne', url: 'https://niditocrochet.com/',
+        desc: 'Boutique en ligne de créations artisanales au crochet, avec un catalogue, un panier et des commandes par WhatsApp. Elle comprend un espace d’administration privé pour gérer les produits, les stocks et les commandes.',
+        alt: 'Rubrique « Comment acheter » de Nidito Crochet : choisir un produit, écrire sur WhatsApp et convenir du paiement et de la livraison.',
+      },
     ],
   },
   rights: 'Tous droits réservés.',

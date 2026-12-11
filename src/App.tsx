@@ -50,6 +50,7 @@ const projectImages: Record<string, { width: number; height: number; variants: r
   relevo: { width: 2400, height: 1350, variants: [480, 800, 1200, 1600, 1920] },
   'r-mas-arquitectura': { width: 1905, height: 913, variants: [480, 800, 1200, 1600] },
   'rio-cine': { width: 2400, height: 1350, variants: [480, 800, 1200, 1600, 1920] },
+  'nidito-crochet': { width: 1345, height: 600, variants: [480, 800] },
 }
 
 function ProjectImage({ id, alt }: { id: string; alt: string }) {
@@ -185,6 +186,9 @@ const content = {
         { id: 'rio-cine', name: 'RÍO CINE', category: 'Audiovisual · Desarrollo web', url: 'https://rio-cine.pages.dev/',
           desc: 'Sitio web para una productora audiovisual de Uruguay, con una propuesta visual cinematográfica que destaca su identidad y sus producciones.',
           alt: 'Portada del sitio de RÍO CINE con cámara cinematográfica, logotipo y navegación sobre fondo oscuro.' },
+        { id: 'nidito-crochet', name: 'Nidito Crochet', category: 'E-commerce · Tienda online', url: 'https://niditocrochet.com/',
+          desc: 'Tienda online de productos artesanales de crochet, con catálogo de productos, carrito de compras y pedidos por WhatsApp. Incluye un panel de administración privado para gestionar productos, stock y pedidos.',
+          alt: 'Sección «Cómo comprar» de Nidito Crochet, con tres pasos para elegir un producto, escribir por WhatsApp y coordinar el pago y la entrega.' },
       ],
     },
     rights: 'Todos los derechos reservados.',
@@ -308,6 +312,9 @@ const content = {
         { id: 'rio-cine', name: 'RÍO CINE', category: 'Audiovisual · Web development', url: 'https://rio-cine.pages.dev/',
           desc: 'Website for an audiovisual production company in Uruguay, featuring a cinematic visual experience that highlights its identity and productions.',
           alt: 'RÍO CINE website hero with a cinema camera, brand logo and navigation against a dark background.' },
+        { id: 'nidito-crochet', name: 'Nidito Crochet', category: 'E-commerce · Online store', url: 'https://niditocrochet.com/',
+          desc: 'An online store for handmade crochet products, with a product catalog, shopping cart and orders via WhatsApp. It includes a private admin panel for managing products, inventory and orders.',
+          alt: 'Nidito Crochet’s How to buy section, showing three steps to choose a product, send a WhatsApp message and arrange payment and delivery.' },
       ],
     },
     rights: 'All rights reserved.',
