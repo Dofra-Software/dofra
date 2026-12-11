@@ -145,7 +145,7 @@ export const frenchContent = {
     items: [
       {
         id: 'odonto360', name: 'odonto360', category: 'Santé · Gestion de cabinet', url: 'https://odonto.dofrasoftware.workers.dev/',
-        desc: 'Gestion complète des cabinets dentaires : dossiers et odontogrammes, agenda par praticien et salle de soins, liste d’attente, devis, paiements, rapports et visualisation 3D des scanners.',
+        desc: 'Gestion complète des cabinets dentaires : dossiers et odontogrammes, agenda par praticien et salle de soins, liste d’attente, devis, paiements et rapports.',
         alt: 'Odontogramme d’odonto360 indiquant les soins réalisés et en attente, ainsi que les dents absentes.',
       },
       {
