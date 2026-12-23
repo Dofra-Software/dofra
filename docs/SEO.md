@@ -14,8 +14,8 @@ Estrategia general y decisiones de marketing: `../marketing/` (fuera del repo, e
 - `title` y `description` incluyen Córdoba. Para el español, `LANGUAGES.es` en `src/App.tsx` debe coincidir, porque la aplicación los reescribe en el navegador.
 - JSON-LD `WebSite` + `ProfessionalService` (nombre, logo, área de servicio, fundadoras y `sameAs` con Instagram, LinkedIn y GitHub). Al sumar perfiles, como el Perfil de Empresa de Google, agregarlos a `sameAs`. Validar con https://search.google.com/test/rich-results y https://validator.schema.org/.
 - `prepare-static-site.mjs` rechaza scripts en línea, salvo `application/ld+json`.
-- `og:image` = `public/og-image.png` (1200×628), generada desde `../google-perfil/_fuente/portada.html`.
+- `og:image` = `public/og-image.png` (1200×628), generada desde `../google-perfil/_fuente/portada.html`, con el logo «Pistas» reemplazado sobre la imagen (4 líneas).
 
 ## Favicons
-- `favicon.ico` (48 px), `icon-192.png` y `apple-touch-icon.png` (180 px) se generan a partir de `../google-perfil/2-logotipo-720x720.png`, que es el logo original sin redibujar sobre #0B1930.
-- No usar `dofra-logo.png` (la «d» blanca sobre transparente) como favicon: no se ve sobre fondo blanco, como en los resultados de Google. Tampoco `favicon.svg`, que es una versión redibujada del logo.
+- Desde el 23/12/2026 los íconos usan el logo «Pistas» (la «d» hecha de líneas) sobre #0B1930: `favicon.ico`, `favicon-48.png` y `favicon.svg` con 2 líneas; `icon-192.png` y `apple-touch-icon.png` con 3, igual que `dofra-logo.png`. Menos líneas en tamaños chicos para que no se empasten.
+- No usar `dofra-logo.png` (la «d» blanca sobre transparente) como favicon: no se ve sobre fondo blanco, como en los resultados de Google.
