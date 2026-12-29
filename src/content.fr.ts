@@ -173,6 +173,11 @@ export const frenchContent = {
         desc: 'Boutique en ligne de créations artisanales au crochet, avec un catalogue, un panier et des commandes par WhatsApp. Elle comprend un espace d’administration privé pour gérer les produits, les stocks et les commandes.',
         alt: 'Rubrique « Comment acheter » de Nidito Crochet : choisir un produit, écrire sur WhatsApp et convenir du paiement et de la livraison.',
       },
+      {
+        id: 'fotalba', name: 'Fotalba', category: 'Photographie · Galeries et ventes', url: 'https://fotalba.com/',
+        desc: 'Plateforme pour photographes professionnels : galeries à partager avec les clients, sélection et vente de photos, portfolio et site web personnel. Tout se gère au même endroit.',
+        alt: 'Page d’accueil de Fotalba en espagnol, avec un titre sur la place que mérite chaque image et une personne qui photographie un paysage de montagnes.',
+      },
     ],
   },
   rights: 'Tous droits réservés.',

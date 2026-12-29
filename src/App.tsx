@@ -51,6 +51,7 @@ const projectImages: Record<string, { width: number; height: number; variants: r
   'r-mas-arquitectura': { width: 1905, height: 913, variants: [480, 800, 1200, 1600] },
   'rio-cine': { width: 2400, height: 1350, variants: [480, 800, 1200, 1600, 1920] },
   'nidito-crochet': { width: 1345, height: 600, variants: [480, 800] },
+  fotalba: { width: 1341, height: 538, variants: [480, 800] },
 }
 
 function ProjectImage({ id, alt }: { id: string; alt: string }) {
@@ -189,6 +190,9 @@ const content = {
         { id: 'nidito-crochet', name: 'Nidito Crochet', category: 'E-commerce · Tienda online', url: 'https://niditocrochet.com/',
           desc: 'Tienda online de productos artesanales de crochet, con catálogo de productos, carrito de compras y pedidos por WhatsApp. Incluye un panel de administración privado para gestionar productos, stock y pedidos.',
           alt: 'Sección «Cómo comprar» de Nidito Crochet, con tres pasos para elegir un producto, escribir por WhatsApp y coordinar el pago y la entrega.' },
+        { id: 'fotalba', name: 'Fotalba', category: 'Fotografía · Galerías y ventas', url: 'https://fotalba.com/',
+          desc: 'Plataforma para fotógrafos profesionales: galerías para compartir con clientes, selección y venta de fotografías, portfolio y un sitio web propio. Todo se administra desde un mismo lugar.',
+          alt: 'Portada de Fotalba con el título «Cada imagen merece un lugar especial.» y una persona fotografiando frente a un paisaje de montañas.' },
       ],
     },
     rights: 'Todos los derechos reservados.',
@@ -315,6 +319,9 @@ const content = {
         { id: 'nidito-crochet', name: 'Nidito Crochet', category: 'E-commerce · Online store', url: 'https://niditocrochet.com/',
           desc: 'An online store for handmade crochet products, with a product catalog, shopping cart and orders via WhatsApp. It includes a private admin panel for managing products, inventory and orders.',
           alt: 'Nidito Crochet’s How to buy section, showing three steps to choose a product, send a WhatsApp message and arrange payment and delivery.' },
+        { id: 'fotalba', name: 'Fotalba', category: 'Photography · Galleries and sales', url: 'https://fotalba.com/',
+          desc: 'A platform for professional photographers: galleries to share with clients, photo selection and sales, a portfolio and a website of their own. Everything is managed from one place.',
+          alt: 'Fotalba homepage in Spanish, with a headline about giving every image a special place and a person taking a photo in front of a mountain landscape.' },
       ],
     },
     rights: 'All rights reserved.',

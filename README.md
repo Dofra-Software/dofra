@@ -24,7 +24,7 @@ npm run dev
 2. **Botón de arrepentimiento y botón de baja:** usan su propio Apps Script con la hoja privada de solicitudes. Su URL `/exec` está en `src/legal/index.ts` (la variable `VITE_REQUESTS_ENDPOINT` la reemplaza si se define). Ver `docs/LEGAL.md`.
 3. **Preguntas frecuentes pendientes:** en `src/App.tsx` hay respuestas con `pending: true` (plazos, dominio y alojamiento, actualizaciones, presupuesto). No se muestran hasta que se completen y se quite esa marca.
 4. **Demos conceptuales:** se retiraron del listado hasta que haya versiones explorables con diseño propio.
-5. **Proyectos:** odonto360, Spa Gestor y AppFotos, con capturas reales en `public/proyectos/` (versión grande y de 800 px). odonto360 y Spa Gestor usan datos sintéticos o ficticios; la foto de AppFotos es de Unsplash (uso aprobado). Los enlaces "Ver proyecto" apuntan a las demos y landings públicas. Relevo usa una captura real de su demo pública (relevo.dofrasoftware.com/demo, datos ficticios), en WebP de 480 a 2400 px.
+5. **Proyectos:** odonto360, Spa Gestor y AppFotos, con capturas reales en `public/proyectos/` (versión grande y de 800 px). odonto360 y Spa Gestor usan datos sintéticos o ficticios; la foto de AppFotos es de Unsplash (uso aprobado). Los enlaces "Ver proyecto" apuntan a las demos y landings públicas. Relevo usa una captura real de su demo pública (relevo.dofrasoftware.com/demo, datos ficticios), en WebP de 480 a 2400 px. Fotalba usa una captura de la portada de fotalba.com.
 6. **Sobre Dofra:** presentación de Franca y Victoria cargada; faltan las fotos (opcional).
 7. **Panel del inicio:** es una demostración con datos ficticios y está identificado como tal.
 
