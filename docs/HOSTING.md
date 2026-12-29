@@ -67,6 +67,7 @@ Mientras tanto, el enlace de correo (`mailto:`) del sitio sigue funcionando como
 | 28/11/2026 | `main@6aaf894` (PR #6): formulario de contacto con los planes, preselección desde «Cotizar Esencial/Pro/Advanced» y casilla de Actualizaciones Plus. Apps Script sin cambios (ya en versión 5) | `a8c0140` (JavaScript `index-Dw70vpSD.js`, CSS `index-sS0bG7sC.css`) | `c387d25` (JavaScript `index-BrtcDqAd.js`) |
 | 23/12/2026 | `main@f4333f7`: logo «Pistas» en menú, footer, favicons e imagen para compartir. Sin cambios de código (mismo JavaScript y CSS) | `e374912` (JavaScript `index-CFID3LgF.js`, CSS `index-sS0bG7sC.css`) | `ea14596` (mismo JavaScript, logo anterior) |
 | 28/12/2026 | `main@ed09341`: Fotalba en la sección Proyectos | `0e8c76a` (JavaScript `index-iM_o3-uU.js`, CSS `index-sS0bG7sC.css`) | `e374912` (JavaScript `index-CFID3LgF.js`) |
+| 29/12/2026 | `main@f66095d`: Fotalba primero en la sección Proyectos | `451db71` (JavaScript `index-DbzSDL0C.js`, CSS `index-sS0bG7sC.css`) | `0e8c76a` (JavaScript `index-iM_o3-uU.js`) |
 
 Después de esta publicación se cargó `TURNSTILE_SECRET` en el Apps Script de contacto (el de solicitudes ya la
 tenía). Pruebas reales en producción correctas el 25/11/2026: ver «Estado en producción» en `docs/LEGAL.md`.
